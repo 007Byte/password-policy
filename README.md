@@ -5,9 +5,6 @@ guidance from **NIST SP 800-63B Rev. 4 (2025)** and the **OWASP Authentication C
 Sheet (2021)**. It contains *only* policy logic — no UI — so it can be imported by any
 program that needs to validate or score a password.
 
-A sample command-line program, `dmv_password_checker.py`, is included to demonstrate
-how to use it.
-
 ## Design
 
 The module follows a **length-first, NIST-aligned** model rather than mandatory
@@ -51,22 +48,6 @@ print(result.detail)    # "STRONG  |  Length: 28  |  Score: 10/10"
 for note in result.failed:
     print(" -", note)
 ```
-
-### Run the demo
-
-```bash
-python dmv_password_checker.py
-```
-
-An interactive prompt collects applicant details and a proposed password, then reports
-the strength verdict. Type `e` at any prompt to exit.
-
-## Files
-
-| File | Purpose |
-|------|---------|
-| `password_policy.py` | The standalone policy/scoring module (import this). |
-| `dmv_password_checker.py` | Example CLI program that imports the module. |
 
 ## References
 

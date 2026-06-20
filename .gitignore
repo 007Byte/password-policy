@@ -1,0 +1,16 @@
+# Cached common-password list downloaded at runtime
+common_pw_cache.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
